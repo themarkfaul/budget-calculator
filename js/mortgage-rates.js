@@ -3,7 +3,7 @@
 var MORTGAGE_RATES = {
     "source": "Freddie Mac Primary Mortgage Market Survey",
     "sourceUrl": "https://www.freddiemac.com/pmms",
-    "asOf": "2022-11-10",
-    "rate30": 7.08,
-    "rate15": 6.38
+    "asOf": "2026-12-03",
+    "rate30": 7.21,
+    "rate15": 6.5
 };
